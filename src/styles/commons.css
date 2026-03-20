@@ -1,0 +1,236 @@
+* {
+    font-family: Raleway;
+}
+
+body {
+    padding: 0 15px;
+}
+
+.menu .menu-item {
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 16px;
+    color: rgba(68, 68, 68, 1);
+    border: none;
+    background: none;
+}
+
+.menu .menu-item .arrow-hover {
+    display: none;
+}
+
+.menu .menu-item.active,
+.menu .menu-item:hover {
+    color: #FF8E8E;
+}
+
+.menu .menu-item:hover .arrow-hover,
+.menu .menu-item.active .arrow-hover {
+    display: inline-block;
+}
+
+.menu .menu-item:hover .arrow-default,
+.menu .menu-item.active .arrow-default {
+    display: none;
+}
+
+.store-description {
+    max-width: 1920px;
+    width: 100%;
+    margin: 50px auto 200px auto;
+    display: flex;
+    gap: 50px;
+    align-items: center;
+    position: relative;
+    justify-content: space-between;
+}
+
+.store-description .description-right {
+    max-width: 800px;
+    width: 100%;
+    height: 400px;
+    background: rgb(241, 242, 243);
+    margin-right: 60px;
+}
+
+.store-description .description-left {
+    z-index: -2;
+    position: absolute;
+}
+
+.store-description .container {
+    display: flex;
+    flex-direction: column;
+    gap: 21px;
+    justify-content: center;
+    align-items: center;
+    max-width: 850px;
+    width: 100%;
+
+}
+
+.store-description .container .shop-info {
+    max-width: 200px;
+    width: 100%;
+}
+
+.store-description .container .shop-info .shop-name {
+    font-family: Josefin Sans;
+    font-size: 80px;
+    font-weight: 400;
+    line-height: 80px;
+    display: flex;
+}
+
+.store-description .container .shop-info .menu {
+    border-left: 1.5px solid rgba(0, 0, 0, 1);
+    display: flex;
+    gap: 12px;
+    padding-left: 12px;
+}
+
+.store-description .container .line {
+    height: 2px;
+    width: 100%;
+    background: rgba(0, 0, 0, 1);
+}
+
+.container {
+    max-width: 1140px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+.container .input {
+    border: none;
+    border-bottom: 1px solid rgba(68, 68, 68, 20%);
+    padding-bottom: 15px;
+    color: rgba(68, 68, 68, 50%);
+    outline: none;
+    padding: 0 0 15px 0;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 24px;
+    width: 100%;
+}
+
+.container .button-wrapper {
+    display: flex;
+    gap: 2px;
+    align-items: center;
+    width: 100%;
+    cursor: pointer;
+    max-width: unset
+}
+
+.container .button-wrapper .button {
+    color: rgba(255, 255, 255, 1);
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 16px;
+    border: none;
+    background: rgba(0, 0, 0, 1);
+    cursor: pointer;
+    width: 100%;
+    text-align: center;
+    padding: 17px 5px;
+}
+
+.container .button-wrapper .vertical-line {
+    width: 2px;
+    height: 100%;
+    background: rgba(0, 0, 0, 1);
+    padding: 25px 0;
+}
+
+.container .price {
+    display: flex;
+    gap: 15px;
+}
+
+.container .price .current-price {
+    font-family: Josefin Sans;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 20px;
+    color: rgba(0, 0, 0, 1);
+}
+
+.container .price .old-price {
+    font-family: Josefin Sans;
+    font-size: 16px;
+    font-weight: 300;
+    line-height: 16px;
+    color: rgba(68, 68, 68, 1);
+    text-decoration: line-through;
+}
+
+.custom-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+}
+
+.container .custom-list .item {
+    color: rgba(68, 68, 68, 1);
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    cursor: pointer;
+    gap: 15px;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 27px;
+}
+
+.container .custom-list .item::before {
+    content: " ";
+    display: block;
+    width: 5px;
+    height: 5px;
+    background-image: url(../assets/icon/square.svg);
+}
+
+.container .custom-list .item.active {
+    color: rgba(255, 142, 142, 1);
+}
+
+.container .custom-list .item.active::before {
+    content: " ";
+    display: block;
+    width: 25px;
+    height: 3px;
+    background-image: url(../assets/icon/small-row.svg);
+}
+
+.container .find-us .find-us-text {
+    margin: 0 0 20px 0;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 27px;
+    color: rgba(0, 0, 0, 1);
+}
+
+.container .find-us .find-us-links {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+.container .find-us .find-us-links .find-us-link a {
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 14px;
+    color: rgba(0, 0, 0, 1);
+}
+
+.container .find-us .find-us-links .line {
+    border-bottom: 1px solid #444444;
+    height: 1px;
+    width: 10px;
+}

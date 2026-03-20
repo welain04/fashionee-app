@@ -1,0 +1,170 @@
+.header {
+    max-width: 1860px;
+    margin: 50px auto 0 auto;
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.header .left-side {
+    display: flex;
+    gap: 65px;
+    align-items: center;
+}
+
+.header .left-side .logo-container {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+}
+
+.header .left-side .logo-container .logo {
+    display: flex;
+    align-items: center;
+} 
+
+.header .left-side .logo-container .burger-menu,
+.header .left-side .logo-container .burger-menu .burger-checkbox {
+    display: none;
+}
+
+.header .left-side .logo-container .burger-menu {
+    position: relative;
+}
+
+.header .left-side .logo-container .burger-menu :checked ~ .drop-down-menu {
+    left: -12px;
+    opacity: 1;
+}
+
+.header .left-side .logo-container .burger-menu .drop-down-menu {
+    position: absolute;
+    top: -12px;
+    background-color: rgb(255, 142, 142);
+    list-style: none;
+    z-index: 2;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 16px;
+    color: rgba(68, 68, 68, 1);     
+    left: -220px;
+    transition: left 0.3s ease, opacity 0.3s ease;
+    opacity: 0;
+}
+
+.header .left-side .logo-container .burger-menu .drop-down-menu li {
+    width: 195px;
+    border: 0.5px solid rgba(68, 68, 68, 10%);
+    padding: 10px 0 10px 75px; 
+}
+
+.header .left-side .logo-container .burger-menu .drop-down-menu a {        
+    color: rgba(68, 68, 68, 1);
+    text-decoration: none;
+    display: block;
+}
+
+.header .left-side .logo-container .burger-menu .drop-down-menu a.active, 
+.header .left-side .logo-container .burger-menu .drop-down-menu li:hover {        
+    background-color: rgb(193, 99, 99)
+}
+
+.header .left-side .logo-container .burger-menu .burger {
+    cursor: pointer;
+    display: block;
+    position: relative;
+    border: none;
+    background: transparent;
+    width: 22px;
+    height: 14px;     
+    z-index: 3;
+}
+ 
+.header .left-side .logo-container .burger-menu .burger::before, 
+.header .left-side .logo-container .burger-menu .burger::after {
+    content: '';
+    left: 0;
+    top: 5px;
+    position: absolute;
+    display: block;
+    width: 100%;
+    height: 2px;
+    border-radius: 10px;
+    background: #000;
+}
+ 
+.header .left-side .logo-container .burger-menu .burger::before {
+    top: 0;
+    box-shadow: 0 11px 0 #000;
+    transition: box-shadow .3s .15s, top .3s .15s, transform .3s;
+}
+ 
+.header .left-side .logo-container .burger-menu .burger::after {
+    bottom: 6.5px;
+    transition: bottom .3s .15s, transform .3s;
+}
+ 
+.header .left-side .logo-container .burger-menu .burger-checkbox:checked + .burger::before {
+    top: 5px;
+    transform: rotate(45deg);
+    box-shadow: 0 6px 0 rgba(0,0,0,0);
+    transition: box-shadow .15s, top .3s, transform .3s .15s;
+    width: 22px;
+}
+ 
+.header .left-side .logo-container .burger-menu .burger-checkbox:checked + .burger::after {
+    bottom: 10px;
+    transform: rotate(-45deg);
+    transition: bottom .3s, transform .3s .15s;
+}
+
+.header .left-side .menu {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+}
+
+.header .right-side {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+}
+
+.header .right-side .header-icon {
+    display: flex;
+    gap: 4px;
+    align-items: center;
+    border: none;
+    background: none;
+    cursor: pointer;
+}
+
+.header .right-side .header-icon .counter {
+    background: #000;
+    color: white;
+    padding: 3px 7px;
+    border-radius: 50%;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 14px;  
+    text-align: right;  
+}
+
+@media screen and (max-width: 450px) { 
+    .header .right-side {
+        gap: 15px;
+    } 
+    .header .left-side .logo-container {
+        gap: 15px;
+    }
+}
+
+@media screen and (max-width: 992px) { 
+    .header .left-side .menu.menu-header {
+        display: none;
+    }
+    
+    .header .left-side .logo-container .burger-menu {
+        display: block;
+    }
+}
